@@ -14,7 +14,7 @@ export default function Navbar() {
   useEffect(() => {
     setMounted(true);
   }, []);
-  
+
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
@@ -23,14 +23,10 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-
-
   const navLinks = [
     { name: "About", href: "#about" },
     { name: "Skills", href: "#skills" },
     { name: "Projects", href: "#projects" },
-    { name: "Services", href: "#services" },
-    { name: "Trading", href: "#trading" },
     { name: "Contact", href: "#contact" },
   ];
 

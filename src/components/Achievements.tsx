@@ -1,28 +1,28 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CheckCircle2, Rocket, Code2, Users } from "lucide-react";
+import { CheckCircle2, Rocket, Code2, Briefcase } from "lucide-react";
 
 export default function Achievements() {
   const stats = [
     {
-      label: "Projects Built",
-      value: "20+",
+      label: "Live Full-Stack & AI Apps",
+      value: "4+",
       icon: <Rocket size={24} />,
     },
     {
-      label: "Client Conversions",
-      value: "35%",
-      icon: <Users size={24} />,
+      label: "Technical Internships",
+      value: "2",
+      icon: <Briefcase size={24} />,
     },
     {
-      label: "Skills Mastered",
-      value: "15+",
+      label: "Core Tech Stack",
+      value: "12+",
       icon: <Code2 size={24} />,
     },
     {
-      label: "Client Satisfaction",
-      value: "100%",
+      label: "Computer Eng. Graduate",
+      value: "2026",
       icon: <CheckCircle2 size={24} />,
     },
   ];

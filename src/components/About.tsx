@@ -22,10 +22,10 @@ export default function About() {
             <div className="absolute -top-24 -right-24 w-48 h-48 bg-primary/10 rounded-full blur-3xl mix-blend-screen group-hover:scale-150 transition-transform duration-1000" />
             
             <p className="text-lg md:text-xl leading-relaxed text-muted-foreground relative z-10">
-              I am a results-driven <span className="text-foreground font-medium">Full Stack Developer and Business Mentor</span> based in Kerala, India, focused on building scalable digital solutions and helping businesses grow through technology. With hands-on experience in modern web development and freelancing, I combine technical expertise with strategic thinking.
+              I am a 2026 <span className="text-foreground font-medium">Computer Engineering graduate</span> and <span className="text-foreground font-medium">Full-Stack Software Developer</span> based in Kerala, India, focused on building fast, scalable web applications and AI-integrated workflows using <span className="text-foreground font-medium">Next.js, React, TypeScript, Python/Django, Node.js, and PostgreSQL</span>.
             </p>
             <p className="text-lg md:text-xl leading-relaxed text-muted-foreground relative z-10">
-              I am also actively exploring <span className="text-foreground font-medium">AI/ML</span> to create smarter, future-ready systems. My goal is to build impactful products, generate multiple income streams, and continuously evolve in both technology and business.
+              Rather than relying only on coursework, I design, build, and deploy end-to-end software—from multi-tenant SaaS platforms (<span className="text-foreground font-medium">VyaparOS</span>) and AI architecture generators (<span className="text-foreground font-medium">ArchGen</span>) to RESTful backend APIs. During my internships at <span className="text-foreground font-medium">First Bench Software</span> and <span className="text-foreground font-medium">LCC Computer Education</span>, I worked on Python data pipelines, API debugging, and structured code reviews. I am available to join immediately for Frontend, Backend, or Full-Stack Developer roles.
             </p>
           </div>
         </motion.div>

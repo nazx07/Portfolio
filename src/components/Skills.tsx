@@ -1,26 +1,26 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Code2, Target, Wrench } from "lucide-react";
+import { Code2, Server, Wrench } from "lucide-react";
 
 export default function Skills() {
   const skillCategories = [
     {
-      title: "Technical Skills",
+      title: "Frontend Development",
       icon: <Code2 size={24} />,
-      skills: ["Next.js", "React", "Tailwind CSS", "Firebase", "JavaScript", "Python"],
+      skills: ["Next.js", "React", "TypeScript", "JavaScript (ES6+)", "Tailwind CSS", "HTML5 / CSS3"],
       delay: 0.1
     },
     {
-      title: "Business & Strategy",
-      icon: <Target size={24} />,
-      skills: ["Digital Marketing", "Negotiation", "Business Strategy"],
+      title: "Backend & Databases",
+      icon: <Server size={24} />,
+      skills: ["Python", "Django REST Framework", "Node.js", "Express.js", "PostgreSQL", "Supabase", "MongoDB"],
       delay: 0.2
     },
     {
-      title: "Tools",
+      title: "AI, Tools & Deployment",
       icon: <Wrench size={24} />,
-      skills: ["Git", "Firebase Console", "Vercel"],
+      skills: ["Git & GitHub", "REST APIs", "LLM Integration", "Vercel", "Postman", "VS Code"],
       delay: 0.3
     },
   ];
@@ -34,9 +34,9 @@ export default function Skills() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">Skills & Expertise</h2>
+          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-4">Technical Skills</h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            A balanced foundation of deep technical knowledge, business acumen, and industry-standard tools.
+            Core technologies and frameworks I use to design, build, and deploy full-stack web applications.
           </p>
         </motion.div>
 

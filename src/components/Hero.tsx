@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, MessageSquareCode } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import Image from "next/image";
 
 export default function Hero() {
@@ -34,33 +34,34 @@ export default function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
             </span>
-            Available for new projects
+            Open to Full-Stack Roles &amp; Select Freelance Projects
           </div>
           
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">
-            I Build Digital <br className="hidden md:block"/> Products, Businesses <br className="hidden md:block"/> & Scalable Solutions
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight leading-tight">
+            Full-Stack &amp; AI <br className="hidden md:block"/> Software Developer <br className="hidden md:block"/> Building Scalable Apps
           </h1>
           
-          <p className="text-xl md:text-2xl text-muted-foreground font-semibold md:max-w-[100%]">
-            Business Mentor <span className="text-primary mx-1">|</span> Freelancer <span className="text-primary mx-1">|</span> Full Stack Developer <span className="text-primary mx-1">|</span> AI/ML Enthusiast
+          <p className="text-lg md:text-xl text-muted-foreground font-semibold">
+            Next.js <span className="text-primary mx-1">|</span> React &amp; TypeScript <span className="text-primary mx-1">|</span> Python &amp; Django <span className="text-primary mx-1">|</span> Node.js &amp; SQL
           </p>
           
-          <p className="text-lg text-muted-foreground/90 md:max-w-md leading-relaxed border-l-2 border-primary pl-4">
-            Full Stack Developer & Business Mentor helping ideas grow into real-world solutions.
+          <p className="text-base md:text-lg text-muted-foreground/90 md:max-w-lg leading-relaxed border-l-2 border-primary pl-4">
+            2026 Computer Engineering graduate building production-ready web platforms, RESTful APIs, and AI-integrated workflows from scratch.
           </p>
           
           <div className="flex flex-wrap items-center gap-4 pt-4">
             <a
-              href="#contact"
+              href="#projects"
               className="px-8 py-4 bg-foreground text-background font-bold rounded-full flex items-center gap-2 hover:scale-105 hover:shadow-[0_0_20px_rgba(255,255,255,0.2)] transition-all duration-300"
             >
-              Hire Me <MessageSquareCode size={20} />
+              View Projects <ArrowRight size={20} />
             </a>
             <a
-              href="#projects"
+              href="/Naseem_Nissamudeen_Resume.pdf"
+              download
               className="px-8 py-4 glass hover:bg-secondary/50 font-bold rounded-full flex items-center gap-2 transition-all duration-300 hover:shadow-lg"
             >
-              View Projects <ArrowRight size={20} />
+              Download Resume <Download size={20} />
             </a>
           </div>
         </motion.div>
